@@ -26,6 +26,7 @@ class ResultActivity : AppCompatActivity() {
         val score = intent.getIntExtra("score", 0)
         val total = intent.getIntExtra("total", 0)
         val categoryId = intent.getIntExtra("category_id", -1)
+        val categoryName = intent.getStringExtra("category_name")
         val username = intent.getStringExtra("username") ?: ""
 
         val tvPlayer = findViewById<TextView>(R.id.tvPlayer)
@@ -53,6 +54,7 @@ class ResultActivity : AppCompatActivity() {
         btnReplay.setOnClickListener {
             val intent = Intent(this, QuizActivity::class.java)
             intent.putExtra("category_id", categoryId)
+            intent.putExtra("category_name", categoryName)
             intent.putExtra("username", username)
             startActivity(intent)
             overridePendingTransition(R.anim.slide_in_right, R.anim.slide_out_left)

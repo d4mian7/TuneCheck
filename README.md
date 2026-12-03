@@ -50,6 +50,8 @@ Min SDK 26 · Target SDK 36 · Java 11.
 **1.0** (tag `v1.0`, 14.10.2026) — wersja omawiana na seminarium: tryb gracza i panel administratora ukończone,
 44 kategorie i 440 pytań, testy jednostkowe 10/10 i integracyjne 31/31.
 
+**1.0.1** (03.12.2026) - poprawka: po kliknięciu „Zagraj ponownie” odliczanie przed quizem znowu pokazuje nazwę kategorii.
+
 ## Znane ograniczenia
 
 - Połączenie przez HTTP, nie HTTPS — hasło i token administratora nie są szyfrowane w sieci; tylko do sieci lokalnej.

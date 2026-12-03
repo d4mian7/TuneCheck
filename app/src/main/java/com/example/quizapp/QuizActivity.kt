@@ -279,6 +279,7 @@ class QuizActivity : AppCompatActivity() {
                     intent.putExtra("score", score)
                     intent.putExtra("total", questions.size)
                     intent.putExtra("category_id", categoryId)
+                    intent.putExtra("category_name", this.intent.getStringExtra("category_name"))
                     intent.putExtra("username", username)
                     startActivity(intent)
                     overridePendingTransition(R.anim.slide_in_right, R.anim.slide_out_left)
