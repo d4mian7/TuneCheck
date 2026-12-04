@@ -52,6 +52,8 @@ Min SDK 26 · Target SDK 36 · Java 11.
 
 **1.0.1** (03.12.2026) - poprawka: po kliknięciu „Zagraj ponownie” odliczanie przed quizem znowu pokazuje nazwę kategorii.
 
+**1.0.2** (04.12.2026) - poprawka: aplikacja działa tylko w pionie (wcześniej obrót telefonu zaczynał quiz od nowa, a w poziomie część odpowiedzi była poza ekranem). Zmiana rozmiaru okna, np. podział ekranu, nie zaczyna quizu od nowa i nie odblokowuje przycisku zapisu na ekranie wyniku (wcześniej ten sam wynik można było zapisać drugi raz).
+
 ## Znane ograniczenia
 
 - Połączenie przez HTTP, nie HTTPS — hasło i token administratora nie są szyfrowane w sieci; tylko do sieci lokalnej.

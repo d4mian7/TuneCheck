@@ -16,28 +16,42 @@
         android:usesCleartextTraffic="true">
         <activity
             android:name=".AddQuestionActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".AdminQuestionsActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".AdminCategoriesActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".AdminPanelActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
+        <!-- wszystkie ekrany działają tylko w pionie (układy nie są przygotowane na poziom).
+             configChanges w quizie i wyniku: zmiana rozmiaru okna (np. podział ekranu) nie tworzy
+             tych ekranów od nowa, więc quiz nie zaczyna się od początku, a ekran wyniku
+             nie odblokowuje przycisku zapisu po zapisaniu wyniku -->
         <activity
             android:name=".ResultActivity"
+            android:configChanges="screenSize|smallestScreenSize|orientation|screenLayout"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".QuizActivity"
+            android:configChanges="screenSize|smallestScreenSize|orientation|screenLayout"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".CategoryActivity"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name=".MainActivity"
             android:windowSoftInputMode="adjustResize|stateAlwaysHidden"
+            android:screenOrientation="portrait"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
